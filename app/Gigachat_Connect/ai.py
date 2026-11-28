@@ -3,7 +3,7 @@ import winsound
 import threading
 from app.Config import config
 
-giga = GigaChat(credentials="Authorization Key", #Замените Authorization Key на свой
+giga = GigaChat(credentials="MDFhMjIzYTUtOTM2OS03ZmY5LWJlNTctODcyNzM4YmMzNWMyOmZlMGJkNWViLThjN2QtNDU0YS1hMzNkLWY4YmY4NGE4OGJmYg==", #Замените Authorization Key на свой
                 verify_ssl_certs=False)
 
 def success():
